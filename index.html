@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Daily Task List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>My Daily Task List</h1>
+    <p class="intro">A small beginner project to add and manage daily tasks.</p>
+
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Enter a task" aria-label="New task" required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <ul id="task-list"></ul>
+    <p id="empty-message">No tasks yet. Add one above.</p>
+    <button id="clear-button" class="clear" type="button">Clear all tasks</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
